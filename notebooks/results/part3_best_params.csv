@@ -1,0 +1,5 @@
+,Hyperparamètres
+SVM linéaire,{'model__C': 0.1}
+SVM RBF,"{'model__C': 0.1, 'model__gamma': 'scale'}"
+SVM polynomial,"{'model__C': 1, 'model__degree': 3}"
+Decision Tree,"{'model__ccp_alpha': 0.005, 'model__criterion': 'entropy', 'model__max_depth': 10, 'model__min_samples_leaf': 10, 'model__min_samples_split': 2}"
